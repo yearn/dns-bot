@@ -12,6 +12,10 @@ cache-mode: none
 
 jobs:
   deploy:
+    permissions:
+      contents: read
+      id-token: write
+      pull-requests: write
     uses: yearn/yearn-gha/.github/workflows/cloudflare-deploy-simple.yml@c5a89152ba13397c42f86e3db239358a1a08632d
     with:
       project: dns-bot
