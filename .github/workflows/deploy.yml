@@ -12,7 +12,7 @@ cache-mode: none
 
 jobs:
   deploy:
-    uses: yearn/yearn-gha/.github/workflows/cloudflare-deploy.yml@d7047bb766f85ae4dfe0c4ab080bee3ebb1a7d31
+    uses: yearn/yearn-gha/.github/workflows/cloudflare-deploy-simple.yml@c5a89152ba13397c42f86e3db239358a1a08632d
     with:
       project: dns-bot
       identity-id: ${{ vars.DOPPLER_PRODUCTION_IDENTITY_ID }}
